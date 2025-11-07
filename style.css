@@ -1,0 +1,275 @@
+/* ---------- General Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- Body ---------- */
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 15px 50px;
+  border-bottom: 2px solid hotpink;
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: hotpink;
+  letter-spacing: 1px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 8px 12px;
+  transition: all 0.3s;
+  border-radius: 4px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background: hotpink;
+  color: black;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  background: linear-gradient(to right, rgba(255, 20, 147, 0.3), rgba(0,0,0,0.8)), 
+              url('images/banner.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 130px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: hotpink;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: hotpink;
+  color: black;
+  padding: 12px 25px;
+  text-decoration: none;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: hotpink;
+  transform: scale(1.05);
+}
+
+/* ---------- Product Sections ---------- */
+.featured, .best, .product-page {
+  text-align: center;
+  padding: 60px 40px;
+  background: #000;
+}
+
+.featured h2, .best h2, .product-page h2 {
+  color: hotpink;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.product {
+  background: #111;
+  border: 1px solid hotpink;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  transition: all 0.3s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px hotpink;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product h3 {
+  color: hotpink;
+  margin-bottom: 8px;
+}
+
+.product p {
+  margin-bottom: 10px;
+}
+
+.product button {
+  background: hotpink;
+  border: none;
+  color: black;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.product button:hover {
+  background: #fff;
+  color: hotpink;
+}
+
+/* ---------- Cart ---------- */
+.cart {
+  padding: 50px 60px;
+  background: #000;
+}
+
+.cart h2 {
+  color: hotpink;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  border: 1px solid hotpink;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  margin-right: 15px;
+}
+
+.cart-total {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.cart-total h3 {
+  color: hotpink;
+}
+
+/* ---------- About ---------- */
+.about {
+  padding: 60px;
+  text-align: center;
+  background: #000;
+}
+
+.about h2 {
+  color: hotpink;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+  color: #eee;
+}
+
+/* ---------- Signup ---------- */
+.signup {
+  text-align: center;
+  padding: 60px;
+}
+
+.signup h2 {
+  color: hotpink;
+  margin-bottom: 25px;
+}
+
+.signup form {
+  background: #111;
+  display: inline-block;
+  padding: 35px 40px;
+  border-radius: 10px;
+  border: 1px solid hotpink;
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.3);
+}
+
+.signup input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid hotpink;
+  background: #000;
+  color: white;
+}
+
+.signup input:focus {
+  outline: none;
+  border-color: #fff;
+}
+
+.signup button {
+  background: hotpink;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  margin-top: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.signup button:hover {
+  background: #fff;
+  color: hotpink;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid hotpink;
+  margin-top: 40px;
+}
+
+footer p {
+  color: hotpink;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
